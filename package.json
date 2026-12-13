@@ -1,0 +1,8 @@
+{
+  "name": "gmail-priority-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test Classifier.test.cjs Engine.test.cjs"
+  }
+}
